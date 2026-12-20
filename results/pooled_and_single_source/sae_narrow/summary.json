@@ -1,0 +1,40 @@
+{
+ "rep": "sae",
+ "grid": [
+  0.01,
+  0.1,
+  1.0,
+  10.0
+ ],
+ "within": 0.6402477584918439,
+ "transfer": 0.567752163755268,
+ "pos_target_drop": 49,
+ "pooled": 0.6352960491588022,
+ "target_trained": 0.6402477584918439,
+ "tt_minus_pooled": 0.004951709333041676,
+ "ci": [
+  -0.05450721846975796,
+  0.06052114766482528
+ ],
+ "pooled_beats_tt": 4,
+ "chosen_C": {
+  "single/MedQuAD": 0.01,
+  "single/MedicationQA": 0.01,
+  "single/MedRedQA": 10.0,
+  "single/AfriMed-QA": 0.01,
+  "single/OpenMedQA": 0.01,
+  "single/MedQA-open": 0.01,
+  "single/HealthCareMagic": 0.01,
+  "single/AskD-English": 0.01,
+  "single/iCliniq": 0.01,
+  "pooled/MedQuAD": 0.01,
+  "pooled/MedicationQA": 0.01,
+  "pooled/MedRedQA": 0.01,
+  "pooled/AfriMed-QA": 0.01,
+  "pooled/OpenMedQA": 0.01,
+  "pooled/MedQA-open": 0.01,
+  "pooled/HealthCareMagic": 0.01,
+  "pooled/AskD-English": 0.01,
+  "pooled/iCliniq": 0.01
+ }
+}

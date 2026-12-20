@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "grid": [
+    1e-07,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "features": 5000,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "domains": [
+    "MedQuAD",
+    "MedicationQA",
+    "MedRedQA",
+    "AfriMed-QA",
+    "OpenMedQA",
+    "MedQA-open",
+    "HealthCareMagic",
+    "AskD-English",
+    "iCliniq"
+  ],
+  "code_sha256": "d2e4af8a7ff86d765bb4dd7277bcbe59544963cdc94a6bce89be6ba596c06032"
+}

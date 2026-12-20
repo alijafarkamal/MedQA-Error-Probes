@@ -1,0 +1,267 @@
+{
+ "stable_f-full": [
+  -0.009072031240285945,
+  -0.03986036580042676,
+  0.018930754502087352,
+  5
+ ],
+ "random-full": [
+  -0.011214335291767383,
+  -0.025958936283962886,
+  0.003564137697536274,
+  1.0
+ ],
+ "pooled_f-full": [
+  -0.034016850376703184,
+  -0.057582060533373225,
+  -0.010097742261484178,
+  3
+ ],
+ "mean_f-full": [
+  -0.005406266142427045,
+  -0.02627404049831236,
+  0.016117953187895363,
+  4
+ ],
+ "pca-full": [
+  -0.056798199627993894,
+  -0.09103274428704394,
+  -0.022092177134493858,
+  0
+ ],
+ "stable_f-random": [
+  0.0021423040514814387,
+  -0.02246871648092022,
+  0.02422123839276953,
+  6.0
+ ],
+ "full-tfidf": [
+  0.12329301104893695,
+  0.07080713940987923,
+  0.1798413072807446,
+  7
+ ],
+ "stable_f-tfidf": [
+  0.114220979808651,
+  0.0565937019911634,
+  0.17621406430260045,
+  8
+ ],
+ "narrow": {
+  "full": 0.6271891503217566,
+  "random": 0.6774736989210743,
+  "pca": 0.6412513083561667,
+  "pooled_f": 0.6565375233025937,
+  "mean_f": 0.6711461111873858,
+  "stable_f": 0.6890871201488106,
+  "tfidf": 0.5818445673073035,
+  "length": 0.520141286678795
+ },
+ "wide": {
+  "full": 0.7045910340359911,
+  "random": 0.6933766987442238,
+  "pca": 0.6477928344079973,
+  "pooled_f": 0.670574183659288,
+  "mean_f": 0.6991847678935641,
+  "stable_f": 0.6955190027957052,
+  "tfidf": 0.5812980229870542,
+  "length": 0.519060842593639
+ },
+ "ap": {
+  "full": 0.4493844222502585,
+  "random": 0.4401107838918044,
+  "pca": 0.3971598199578292,
+  "pooled_f": 0.4469448744845968,
+  "mean_f": 0.4462095858733896,
+  "stable_f": 0.4324038405449896,
+  "tfidf": 0.337298200614788,
+  "length": 0.3161987651820793
+ },
+ "single": {
+  "dense_narrow": {
+   "rep": "dense",
+   "grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+   ],
+   "within": 0.6365500097384387,
+   "transfer": 0.5577705177272728,
+   "pos_target_drop": 54,
+   "pooled": 0.6272159628485692,
+   "target_trained": 0.6365500097384387,
+   "tt_minus_pooled": 0.009334046889869496,
+   "ci": [
+    -0.05441564101585548,
+    0.07696812902984337
+   ],
+   "pooled_beats_tt": 3,
+   "chosen_C": {
+    "single/MedQuAD": 1.0,
+    "single/MedicationQA": 0.01,
+    "single/MedRedQA": 0.01,
+    "single/AfriMed-QA": 0.01,
+    "single/OpenMedQA": 0.01,
+    "single/MedQA-open": 0.01,
+    "single/HealthCareMagic": 0.01,
+    "single/AskD-English": 0.01,
+    "single/iCliniq": 0.01,
+    "pooled/MedQuAD": 0.01,
+    "pooled/MedicationQA": 0.01,
+    "pooled/MedRedQA": 0.01,
+    "pooled/AfriMed-QA": 0.01,
+    "pooled/OpenMedQA": 0.01,
+    "pooled/MedQA-open": 0.01,
+    "pooled/HealthCareMagic": 0.01,
+    "pooled/AskD-English": 0.01,
+    "pooled/iCliniq": 0.01
+   }
+  },
+  "dense_wide": {
+   "rep": "dense",
+   "grid": [
+    1e-07,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+   ],
+   "within": 0.6752467257699215,
+   "transfer": 0.6134168752934279,
+   "pos_target_drop": 54,
+   "pooled": 0.7045910340359911,
+   "target_trained": 0.6752467257699215,
+   "tt_minus_pooled": -0.029344308266069596,
+   "ci": [
+    -0.07706506902105757,
+    0.015574521619818094
+   ],
+   "pooled_beats_tt": 5,
+   "chosen_C": {
+    "single/MedQuAD": 1.0,
+    "single/MedicationQA": 1e-06,
+    "single/MedRedQA": 0.0001,
+    "single/AfriMed-QA": 0.001,
+    "single/OpenMedQA": 0.0001,
+    "single/MedQA-open": 0.001,
+    "single/HealthCareMagic": 1e-06,
+    "single/AskD-English": 1e-06,
+    "single/iCliniq": 0.0001,
+    "pooled/MedQuAD": 0.0001,
+    "pooled/MedicationQA": 0.0001,
+    "pooled/MedRedQA": 0.001,
+    "pooled/AfriMed-QA": 0.0001,
+    "pooled/OpenMedQA": 0.0001,
+    "pooled/MedQA-open": 0.0001,
+    "pooled/HealthCareMagic": 0.0001,
+    "pooled/AskD-English": 0.0001,
+    "pooled/iCliniq": 0.001
+   }
+  },
+  "sae_narrow": {
+   "rep": "sae",
+   "grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+   ],
+   "within": 0.6402477584918439,
+   "transfer": 0.567752163755268,
+   "pos_target_drop": 49,
+   "pooled": 0.6352960491588022,
+   "target_trained": 0.6402477584918439,
+   "tt_minus_pooled": 0.004951709333041676,
+   "ci": [
+    -0.05450721846975796,
+    0.06052114766482528
+   ],
+   "pooled_beats_tt": 4,
+   "chosen_C": {
+    "single/MedQuAD": 0.01,
+    "single/MedicationQA": 0.01,
+    "single/MedRedQA": 10.0,
+    "single/AfriMed-QA": 0.01,
+    "single/OpenMedQA": 0.01,
+    "single/MedQA-open": 0.01,
+    "single/HealthCareMagic": 0.01,
+    "single/AskD-English": 0.01,
+    "single/iCliniq": 0.01,
+    "pooled/MedQuAD": 0.01,
+    "pooled/MedicationQA": 0.01,
+    "pooled/MedRedQA": 0.01,
+    "pooled/AfriMed-QA": 0.01,
+    "pooled/OpenMedQA": 0.01,
+    "pooled/MedQA-open": 0.01,
+    "pooled/HealthCareMagic": 0.01,
+    "pooled/AskD-English": 0.01,
+    "pooled/iCliniq": 0.01
+   }
+  },
+  "sae_wide": {
+   "rep": "sae",
+   "grid": [
+    1e-07,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+   ],
+   "within": 0.6616070925464852,
+   "transfer": 0.5759571962064407,
+   "pos_target_drop": 53,
+   "pooled": 0.6964211092540245,
+   "target_trained": 0.6616070925464852,
+   "tt_minus_pooled": -0.03481401670753925,
+   "ci": [
+    -0.08153857252930012,
+    0.011906896265858542
+   ],
+   "pooled_beats_tt": 3,
+   "chosen_C": {
+    "single/MedQuAD": 0.001,
+    "single/MedicationQA": 0.01,
+    "single/MedRedQA": 10.0,
+    "single/AfriMed-QA": 0.01,
+    "single/OpenMedQA": 1e-07,
+    "single/MedQA-open": 1e-07,
+    "single/HealthCareMagic": 0.01,
+    "single/AskD-English": 1e-05,
+    "single/iCliniq": 0.001,
+    "pooled/MedQuAD": 0.001,
+    "pooled/MedicationQA": 0.001,
+    "pooled/MedRedQA": 0.001,
+    "pooled/AfriMed-QA": 0.001,
+    "pooled/OpenMedQA": 0.0001,
+    "pooled/MedQA-open": 0.0001,
+    "pooled/HealthCareMagic": 0.0001,
+    "pooled/AskD-English": 0.001,
+    "pooled/iCliniq": 0.001
+   }
+  }
+ },
+ "per_corpus_full": {
+  "MedQuAD": 0.8186195826645265,
+  "MedicationQA": 0.7787878787878788,
+  "MedRedQA": 0.5727459016393442,
+  "AfriMed-QA": 0.8249624060150376,
+  "OpenMedQA": 0.7166521360069746,
+  "MedQA-open": 0.6397200772200773,
+  "HealthCareMagic": 0.5566619250829776,
+  "AskD-English": 0.5858333333333333,
+  "iCliniq": 0.8473360655737704
+ },
+ "random_range": [
+  0.679411596028708,
+  0.7105492338955695
+ ]
+}

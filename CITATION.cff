@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use the code, labels or activations, please cite the paper below.
+title: "Pre-generation answer error probes for medical QA (Gemma-3-4B-IT)"
+type: software
+authors: &authors
+  - {family-names: Jafar, given-names: Ali}
+  - {family-names: Ghani, given-names: Abdul}
+  - {family-names: Tayyab, given-names: Muhammad}
+  - {family-names: Bashir, given-names: Maryam}
+license: MIT
+repository-code: https://github.com/alijafarkamal/medqa-error-probes
+url: https://huggingface.co/datasets/aliJafar/gemma3-medqa-error-probes
+keywords: [hallucination detection, uncertainty, linear probes, medical question answering, distribution shift, sparse autoencoders, Gemma]
+preferred-citation:
+  type: article
+  title: "How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3"
+  authors: *authors
+  year: 2026
+  journal: arXiv preprint arXiv:2611.39575
+  doi: 10.48550/arXiv.2611.39575
+  url: https://arxiv.org/abs/2611.39575
