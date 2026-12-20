@@ -59,7 +59,7 @@ labels = load_dataset("aliJafar/gemma3-medqa-error-probes", "labels", split="tra
 
 | Path | Contents |
 |---|---|
-| `per_question.parquet` | 4,973 rows: dataset, source id, question SHA-256, split, `answer_incorrect` label, judge label, token counts. No question, reference or answer text; use the hash to find each question in its source. |
+| `per_question.parquet` | 4,973 rows: dataset, source id, question SHA-256, split, `answer_incorrect` label, judge label, token counts. question, reference answers, Gemma's answer and the judge's reason (text omitted for MedRedQA, whose source requires an ethics agreement). |
 | `dense_layer17/<dataset>.npy` | float32 [rows, 2560], row order as in the table |
 | `sae_layer17.npz` | SciPy CSR [4973, 16384] Gemma Scope SAE latents, row-aligned with the table |
 
