@@ -8,7 +8,7 @@ authors: &authors
   - {family-names: Tayyab, given-names: Muhammad}
   - {family-names: Bashir, given-names: Maryam}
 license: MIT
-repository-code: https://github.com/alijafarkamal/medqa-error-probes
+repository-code: https://github.com/alijafarkamal/MedQA-Error-Probes
 url: https://huggingface.co/datasets/aliJafar/gemma3-medqa-error-probes
 keywords: [hallucination detection, uncertainty, linear probes, medical question answering, distribution shift, sparse autoencoders, Gemma]
 preferred-citation:
